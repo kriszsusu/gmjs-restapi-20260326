@@ -1,0 +1,11 @@
+Nev;Iskola;Eroszint;MutacioFoka;BefejezettSzornyvadaszatok
+Geralt;Farkas;98;Magas;150
+Ciri;Farkas;95;Alacsony;45
+Lambert;Farkas;88;Közepes;75
+Eskel;Farkas;90;Közepes;82
+Letho;Kígyó;94;Magas;120
+Gaetan;Macska;82;Közepes;60
+Gerd;Medve;92;Magas;115
+Kiyan;Macska;75;Kritikus;30
+Coën;Gryffon;85;Közepes;55
+Vesemir;Farkas;96;Magas;300
