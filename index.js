@@ -23,6 +23,12 @@ app.post('/users', (req, res) => {
     res.status(201).json(newUser);
 });
 
+app.delete('/users/:id', (req, res) => {
+    const userId = parseInt(req.params.id);
+    users = users.filter(user => user.id !== userId);
+    res.json({message: "Törölve"});
+});
+
 app.listen(port, () => {
     console.log("lol");
 });
